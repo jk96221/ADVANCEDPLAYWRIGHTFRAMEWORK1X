@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "CommonJS",
+    "lib": ["ES2021", "DOM"],
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "resolveJsonModule": true,
+    "types": ["node"],
+    "noEmit": true,
+    "paths": {
+        "api/*":["./src/api/*"],
+        "config/*":["./src/config"],
+        "@fixtures/*":["./src/fixtures"],
+        "@pages/*":["./src/pages/*"],
+        "@testdata/*":["./src/testdata/*"],
+        "@utils/*":["./src/utils/*"],
+        "@tests/*":["./src/tests/*"]   
+    },
+    "types": ["node", "playwright"]
+  },
+
+  "include": [
+    "tests/**/*.ts",
+    "src/**/*.ts",
+    "source/**/*.ts",
+    "utils/**/*.ts",
+    "playwright.config.ts"
+  ],
+  "exclude": ["node_modules", "dist"]
+}
